@@ -1,1 +1,1 @@
-- classroom.jpg: https://userdisk.webry.biglobe.ne.jp/012/472/52/N000/000/000/BG26a_80.jpg
+[素材集]()
