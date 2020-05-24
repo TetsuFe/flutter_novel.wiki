@@ -1,1 +1,2 @@
-[素材集]()
+- [素材集](https://github.com/TetsuFe/flutter_novel/wiki/%E7%B4%A0%E6%9D%90%E9%9B%86)
+- [用語集（DDD用）](https://github.com/TetsuFe/flutter_novel/wiki/%E7%94%A8%E8%AA%9E%E9%9B%86)
